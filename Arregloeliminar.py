@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 frutas=["sandia","platano","manzana","pera","melon"]
 print("Las frutas son",frutas)
 frutas.remove("pera")
