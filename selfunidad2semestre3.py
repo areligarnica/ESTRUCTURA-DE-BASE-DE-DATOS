@@ -1,3 +1,4 @@
+ARELI GARNICA
 #self:sirve para que los metodos puedan acceder a los datos y funciones de la
 class pila:
     def  __init__(self):  # Dos guiones en  cada lado (__init__ )
