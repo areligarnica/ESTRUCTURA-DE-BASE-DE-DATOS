@@ -1,4 +1,5 @@
-     
+    ARELI GARNICA
+
 pila=[]
     
 capacidad_maxima =int(input("Ingresa la capacidad:"))
