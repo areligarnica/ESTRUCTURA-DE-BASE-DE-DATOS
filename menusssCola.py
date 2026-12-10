@@ -1,3 +1,4 @@
+ARELI GARNICA
 class PilaEstatica:
     def _init_(self, capacidad):
         self.capacidad = capacidad
