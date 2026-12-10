@@ -1,4 +1,4 @@
-
+ARELI GARNICA
  # Pila Estática
 class PilaEstatica:
     def __init__(self, capacidad):
