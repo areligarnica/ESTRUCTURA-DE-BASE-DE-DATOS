@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 #metodo secuencial(lineal)
 def secuencial():  
     numeros=[int(x)for x in input("Ingresa los numeros separados por espacio:").split()]
