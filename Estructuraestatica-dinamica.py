@@ -1,3 +1,4 @@
+ARELI GARNICA
 #Estructura estatica
 capacidad = 3
 azteca = []
