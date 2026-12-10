@@ -1,3 +1,4 @@
+ARELI GARNICA
 #metodo de seleccion -seleccion sort
 numeros=[int(x)for x in  input("Ingresa los numeros separados con espacio:").split()]
 for i in range(len(numeros)):
