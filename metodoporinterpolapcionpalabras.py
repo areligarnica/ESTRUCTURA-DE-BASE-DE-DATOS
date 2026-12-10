@@ -1,3 +1,4 @@
+ARELI GARNICA
 palabras=["arbol","carlos","pedro"]
 buscar=input("Ingresa la palabra a buscar:")
 
