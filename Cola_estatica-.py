@@ -1,4 +1,7 @@
+ARELI GARNICA
+
 capacidad=3
+
 cola= []
 
 numeros=input("Ingresa un valor con espacio:")
