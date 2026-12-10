@@ -1,4 +1,4 @@
-
+ARELI GARNICA
 #Estructura estatica
 
 nombre2= []
