@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 #crear una cola
 cola=[]
 capacidad=int(input("Ingresa la capacidad:"))
