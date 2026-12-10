@@ -1,3 +1,4 @@
+ARELI GARNICA
 pila=[]
 elemento = input("Ingresa un elemento:")
 pila.append(elemento)
