@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 import math
 def secuencial_numeros():
     buscar=int(input("Ingresa el numero a buscar:"))
