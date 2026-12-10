@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 while True:
     print("-Menu principal")
     print("1.- Encontrar si un numero es primo o no")
