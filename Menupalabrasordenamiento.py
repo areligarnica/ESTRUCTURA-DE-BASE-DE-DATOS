@@ -1,3 +1,5 @@
+ARELI GARNICA
+
 def burbujasort(): 
   #metodo burbuja 
     for i in range (len(palabras)):
