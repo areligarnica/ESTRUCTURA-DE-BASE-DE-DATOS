@@ -1,3 +1,4 @@
+ARELIGARNICA
 class PilaEstatica:
     def __init__(self,capacidad):
         self.capacidad =capacidad
